@@ -2,6 +2,10 @@
 
 Kursmaterial für das Seminar „KI in Finance: Analyse, Vorhersage & Risikomanagement“.
 
+Folien zum Mitlesen: <https://grigory-consulting.github.io/ki-in-finance/>
+
+Folien als PDF: <https://grigory-consulting.github.io/ki-in-finance/ki-in-finance-folien.pdf>
+
 Das Archiv `ki-in-finance-ohne-loesungen.zip` liegt im neuesten Release. Es enthält die Übungsfassungen der Labs, Lab 0 (Setup-Check), `labs/install.R`, die Kursdaten, Agenda, Übungsübersicht und die Folien ohne Notes. Lösungen sind nicht enthalten.
 
 ## Einrichten
