@@ -11,3 +11,6 @@ chat <- chat_openai(
 
 # Sendet eine Frage und gibt die Antwort aus.
 chat$chat("Sag Hallo in einem Satz.")
+
+
+EST/B.EU000A2X2A25.WT
