@@ -1,16 +1,7 @@
-library(ellmer)
-
-# Liest LLM_API_KEY aus labs/.env, falls er noch nicht gesetzt ist.
-if (is.na(Sys.getenv("LLM_API_KEY", unset = NA))) readRenviron(".env")
-
-# Legt einen Chat mit dem OpenAI-Modell an.
-chat <- chat_openai(
-  model = "gpt-4.1-mini",
-  credentials = function() Sys.getenv("LLM_API_KEY")
-)
-
-# Sendet eine Frage und gibt die Antwort aus.
-chat$chat("Sag Hallo in einem Satz.")
-
-
-EST/B.EU000A2X2A25.WT
+library(tidymodels)   # rsample, recipes, parsnip, workflows, tune, yardstick
+library(readxl)
+library(probably)     # Kalibrierung: cal_estimate_logistic, cal_apply, cal_plot_breaks
+library(xgboost)      # Version 3: xgb.train mit xgb.params, xgboost(x, y)
+library(shapviz)      # SHAP: sv_importance, sv_dependence, sv_waterfall
+tidymodels_prefer()
+sapply(c("tidymodels", "xgboost", "probably", "yardstick", "shapviz"), function(p) 
