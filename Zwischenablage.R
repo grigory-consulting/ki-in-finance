@@ -10,6 +10,7 @@ metriken <- rbind(
 metriken
 
 wichtig <- sort(rf$variable.importance, decreasing = TRUE)
+farben <- c(navy = "#183b66", blau = "#2459a6", hell = "#9bb5d9", grau = "#8c8c8c")
 ggplot(data.frame(feature = names(wichtig), wert = wichtig), aes(x = reorder(feature, wert), y = wert)) +
   geom_col(fill = farben["blau"]) + coord_flip() +
   labs(x = NULL, y = "Impurity-Wichtigkeit", title = "Random Forest: Wichtigkeit der Features")
